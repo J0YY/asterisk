@@ -1,0 +1,24 @@
+{
+  "name": "@asterisk/crypto",
+  "version": "0.0.0",
+  "private": false,
+  "type": "module",
+  "main": "dist/index.js",
+  "module": "dist/index.mjs",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "dev": "tsc -w -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "lint": "eslint src --ext .ts,.tsx"
+  },
+  "dependencies": {
+    "@noble/curves": "^1.4.0",
+    "@stablelib/chacha20poly1305": "^1.0.1",
+    "@stablelib/random": "^1.0.2",
+    "@asterisk/shared": "workspace:*"
+  },
+  "devDependencies": {
+    "typescript": "^5.4.2"
+  }
+}

@@ -1,0 +1,24 @@
+# Node
+node_modules
+.npmrc
+.pnpm-store
+.pnp.*
+
+# Builds
+**/dist
+**/.turbo
+**/.next
+**/out
+**/coverage
+**/playwright-report
+**/test-results
+
+# Env
+.env
+.env.*
+!.env.example
+
+# IDE
+.idea
+.vscode/*.log
+.DS_Store

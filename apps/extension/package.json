@@ -1,0 +1,31 @@
+{
+  "name": "@apps/extension",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "lint": "eslint src --ext .ts,.tsx",
+    "pack": "mkdir -p artifacts && cd dist && zip -r ../artifacts/asterisk-mv3.zip . || true"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "dexie": "^4.0.8",
+    "@asterisk/shared": "workspace:*",
+    "@asterisk/crypto": "workspace:*",
+    "@asterisk/ui": "workspace:*",
+    "uuid": "^9.0.1"
+  },
+  "devDependencies": {
+    "@crxjs/vite-plugin": "^2.0.0-beta.28",
+    "@types/chrome": "^0.0.263",
+    "@types/react": "^18.2.66",
+    "@types/react-dom": "^18.2.22",
+    "eslint": "^9.0.0",
+    "typescript": "^5.4.2",
+    "vite": "^5.2.8"
+  }
+}

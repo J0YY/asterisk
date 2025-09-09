@@ -1,0 +1,48 @@
+{
+  "name": "asterisk",
+  "private": true,
+  "packageManager": "pnpm@9",
+  "version": "0.0.0",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/J0YY/asterisk.git"
+  },
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "turbo run dev --parallel",
+    "build": "turbo run build",
+    "lint": "eslint .",
+    "format": "prettier -w .",
+    "typecheck": "turbo run typecheck",
+    "test": "turbo run test --filter=@asterisk/shared",
+    "test:e2e": "turbo run test:e2e",
+    "prepare": "husky install",
+    "pack:ext": "pnpm --filter @apps/extension run pack || echo \"pack script pending\"",
+    "changeset": "changeset",
+    "version-packages": "changeset version && pnpm install -r"
+  },
+  "lint-staged": {
+    "*.{ts,tsx,js,jsx,json,css,md}": [
+      "prettier --write",
+      "eslint --fix"
+    ]
+  },
+  "devDependencies": {
+    "@changesets/changelog-git": "^0.1.9",
+    "@types/node": "^20.11.30",
+    "@typescript-eslint/eslint-plugin": "^7.0.0",
+    "@typescript-eslint/parser": "^7.0.0",
+    "eslint": "^9.0.0",
+    "eslint-config-prettier": "^9.1.0",
+    "eslint-plugin-import": "^2.29.1",
+    "husky": "^9.0.0",
+    "lint-staged": "^15.2.0",
+    "prettier": "^3.2.5",
+    "turbo": "^2.0.0",
+    "vitest": "^1.6.0",
+    "typescript": "^5.4.2"
+  }
+}
