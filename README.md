@@ -1,4 +1,4 @@
-## Asterisk — Whispers & Footnotes
+## Asterisk ✨
 
 Leave gentle, emotional footnotes anywhere on the web. Select text on any page to add a private whisper or share into toggleable spaces (partner pods, friend groups, collectives). Spaces support modes: Ghost (quiet), Ping (notify), Chain (narrative threads). Designed local‑first with optional sync, end‑to‑end encryption for shared content, and graceful offline.
 
